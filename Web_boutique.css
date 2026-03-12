@@ -1,0 +1,520 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-repeat: no-repeat;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.Logo {
+  font-size: 36px;
+   text-shadow: 3px 3px 3px black;
+  color: gold;
+  font-weight: bold;
+}
+
+.image img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+}
+
+nav {
+  border: 5px solid rgb(9, 13, 10);
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px 35px;
+  font-size: medium;
+  font-style: italic;
+  background-color: rgb(89, 208, 135);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.bouton,
+.yan,
+.a,
+.n,
+.i,
+.s{
+  background-color: gold;
+  color: black;
+  border: none;
+  padding: 15px;
+  text-align: center;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  border-radius: 2rem;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+}
+
+.fond_ecran img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  position: relative;
+
+}
+
+.fond_ecran {
+  background-image: url("fond_boutique.png");
+  background-size: contain;
+  background-repeat: repeat;
+  background-position: center;
+  width: 100%;
+  height: 100%;
+  padding: 2rem 0 0 0  ;
+} 
+main {
+  
+  width:100%;
+}
+
+.produits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3em;
+  justify-content: center;
+  padding: 2em 0;
+}
+
+.produit,
+.produit_1,
+.produit_3,
+.produit_4,
+.produit_5,
+.produit_6,
+.produit_7,
+.produit_8,
+.produit_9,
+.produit_10,
+.produit_11,
+.produit_12 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+  border: 3px solid gold;
+  border-radius: 10px;
+  padding: 1em;
+  background-color: rgb(89, 208, 135);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.produit img,
+.produit_1 img,
+.produit_3 img,
+.produit_4 img,
+.produit_5 img,
+.produit_6 img,
+.produit_7 img,
+.produit_8 img,
+.produit_9 img,
+.produit_10 img,
+.produit_11 img,
+.produit_12 img{
+  width: 100%;
+  height: 15rem;
+  border: 5px solid gold;
+  border-radius: 10px;
+  
+}
+
+.produit h2,
+.produit_1 h2,
+.produit_3 h3,
+.produit_4 h4,
+.produit_5 h5,
+.produit_6 h6,
+.produit_7 h6,
+.produit_8 h6,
+.produit_9 h6,
+.produit_10 h6,
+.produit_11 h6,
+.produit_12 h6{
+  font-size: 18px;
+  margin-top: 10px;
+  background-color: rgb(89, 208, 135);
+  border: 3px solid gold;
+  padding: 5px;
+  text-align: center;
+  width: 100%;
+}
+
+.produit p,
+.produit_1 p,
+.produit_3 p,
+.produit_4 p,
+.produit_5 p,
+.produit_6 p,
+.produit_7 p,
+.produit_8 p,
+.produit_9 p,
+.produit_10 p,
+.produit_11 p,
+.produit_12 p {
+  font-size: 15px;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: rgb(89, 208, 135);
+  border: 3px solid gold;
+  color: black;
+  width: 100%;
+  text-align: left;
+}
+
+.produit .prix,
+.produit_1 .prix,
+.produit_3 .prix_3,
+.produit_4 .prix_4,
+.produit_5 .prix_5,
+.produit_6 .prix_6,
+.produit_7 .prix_7,
+.produit_8 .prix_8,
+.produit_9 .prix_9,
+.produit_10 .prix_10,
+.produit_11 .prix_11,
+.produit_12 .prix_12 {
+  font-weight: bold;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: rgb(89, 208, 135);
+  border: 3px solid gold;
+  width: 100%;
+  text-align: center;
+}
+
+.produit button,
+.produit_1 button,
+.produit_3 button,
+.produit_4 button,
+.produit_5 button,
+.produit_6 button,
+.produit_7 button,
+.produit_8 button,
+.produit_9 button,
+.produit_10 button,
+.produit_11 button,
+.produit_12 button {
+  background-color: gold;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+
+.catégories {
+  background-color: rgb(89, 208, 135);
+  padding: 3rem 1rem;
+  text-align: center;
+  border-top: 5px solid gold;
+  border-bottom: 5px solid gold;
+  
+  
+  
+ 
+}
+.ca {
+  background-color: transparent !important;
+  
+  border-top: none !important;
+  border-bottom: none !important;
+  
+}
+
+.catégories h2 {
+  font-size: 28px;
+  color: gold;
+  text-shadow: 3px 3px 3px black;
+  margin-bottom: 2.5rem;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.catégorie_type {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+
+.catégorie_parasite,
+.catégorie_complément,
+.catégorie_aliment,
+ .catégorie_soin{
+  background-color: gold;
+  color: black;
+  padding: 2rem;
+  border-radius: 15px;
+  width: 280px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 3px solid black;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.catégorie_parasite:hover,
+.catégorie_complément:hover,
+.catégorie_aliment:hover,
+.catégorie_soin:hover{
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+.catégorie_parasite h3,
+.catégorie_complément h3,
+.catégorie_aliment h3,
+.catégorie_soin h3 {
+  font-size: 20px;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: rgb(9, 13, 10);
+}
+
+
+.catégorie_parasite p,
+.catégorie_complément p,
+.catégorie_aliment p,
+.catégorie_soin p {
+  font-size: 16px;
+  line-height: 1.4;
+  color: black;
+}
+
+
+.footer {
+  background: rgb(89, 208, 135);
+  color: black;
+  padding: 40px ;
+  font-family: 'Segoe UI', sans-serif;
+  width: 100%;
+  display: flex;
+  
+  justify-content: space-evenly ;
+  
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+ padding: 2rem 0;
+  gap: 60px;
+}
+
+.footer-logo h2 {
+  color: rgb(11, 11, 11);
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  color: rgb(14, 14, 13);
+  font-size: 14px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: rgb(12, 12, 12);
+ 
+}
+
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+  color: rgb(14, 14, 13);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: black;
+}
+
+.footer-social .social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #0e0d0d;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.footer-social .social-icons a:hover {
+  color: #070707;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #000000;
+  color: #080808;
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .catégorie_type {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .catégories h2 {
+    font-size: 24px;
+  }
+
+  .catégorie_parasite,
+  .catégorie_complément,
+  .catégorie_aliment,
+   .catégorie_soin{
+    width: 90%;
+  }
+
+  .catégorie_parasite h3,
+  .catégorie_complément h3,
+  .catégorie_aliment h3,
+  .catégorie_soin h3{
+    font-size: 18px;
+  }
+
+  .catégorie_parasite p,
+  .catégorie_complément p,
+  .catégorie-aliment p,
+  .catégorie_soin p {
+    font-size: 15px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-logo,
+  .footer-links,
+  .footer-social {
+    margin-bottom: 30px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .produits {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .produit,
+  .produit_1,
+  .produit_3,
+  .produit_4,
+  .produit_5,
+  .produit_6,
+  .produit_7,
+  .produit_8,
+  .produit_9,
+  .produit_10,
+  .produit_11,
+  .produit_12 {
+    width: 90%;
+    padding: 1em;
+  }
+
+  .produit img,
+  .produit_1 img,
+  .produit_3 img,
+  .produit_4 img,
+  .produit_5 img,
+  .produit_6 img,
+  .produit_7 img,
+  .produit_8 img,
+  .produit_9 img,
+  .produit_10 img,
+  .produit_11 img,
+  .produit_12 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  .footer-logo,
+  .footer-links,
+  .footer-social {
+    width: 100%;
+  }
+
+  .footer-links ul {
+    padding-left: 0;
+  }
+
+  .footer-links ul li {
+    margin-bottom: 8px;
+  }
+
+  .Logo {
+    font-size: 28px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

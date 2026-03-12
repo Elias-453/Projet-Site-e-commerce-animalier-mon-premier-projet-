@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulaire de Contact</title>
+    <link rel="stylesheet" href="formulaire_pawsome.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <h1>PAWSOME</h1>
+      <div class="image">
+        <img
+          src="https://cdn.shopify.com/s/files/1/1038/1798/files/32._fox_logo_design_fa421e70-3b70-465d-8001-bbe50257c2b5.jpg?v=1715321835"
+          alt="logo renardeau"
+        />
+      </div>
+      <div class="navigation">
+        <ul>
+          <li>
+            <a class="début" href="TPN_SiteWeb.html" target="_blank">Accueil</a>
+          </li>
+          <li>
+            <a class="store" href="Web_boutique.html" target="_blank"
+              >Boutique</a
+            >
+          </li>
+          <li>
+            <a class="service" href="Serviceanimal.html" target="_blank"
+              >Service animal</a
+            >
+          </li>
+          <li>
+            <a class="connect" href="Login.html" target="blank">Connexion</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="fond_écran">
+  <div class="contenu">
+    <h1>FORMULAIRE DE CONTACT</h1>
+    <br />
+    <br />
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input
+        type="hidden"
+        name="access_key"
+        value="82e45e01-59d7-4ca2-b20c-30b8ad6672b7"
+      />
+
+      <label for="nom"></label>
+      <input type="text" id="nom" placeholder="Nom" required name="nom" />
+      <br />
+
+      <label for="prenom"> </label>
+      <input type="text" id="prenom" placeholder="Prénom" required name="prénom" />
+      <br />
+
+      <label for="mail"></label>
+      <input type="email" id="mail" placeholder="Adresse mail" required name="mail" />
+      <br />
+
+      <label for="telephone"> </label>
+      <input type="tel" id="telephone" placeholder="Téléphone" required name="telephone" />
+      <br />
+
+      <label for="message"> </label>
+      <textarea id="message" placeholder="Message" name="message"></textarea>
+      <br />
+
+      <button type="submit">ENVOYER</button>
+    </form>
+  </div>
+</div>
+
+
+    <footer class="footer">
+      
+      <p>
+    2025 Pawsome - Tous droits réservés | Mentions légales | Crédits
+  </p>
+    </footer>
+  </body>
+</html>

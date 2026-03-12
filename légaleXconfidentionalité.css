@@ -1,0 +1,162 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: #2C3E50;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+nav {
+  width: 96%;
+  height: 18vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 35px;
+  font-style: italic;
+  background-color: rgb(152, 147, 216);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+nav h1 {
+  font-size: 40px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.navigation ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.navigation ul li a {
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+li {
+  display: flex;
+  background-color: gold;
+  color: aliceblue;
+  border: none;
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+  margin: 4px 2px;
+  border-radius: 2rem;
+  transition: transform 0.3s;
+}
+
+li:hover {
+  transform: scale(1.05);
+  color: red;
+}
+
+.image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.image img {
+  width: 150px;
+  height: 130px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+}
+
+.bloc {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #2C3E50;
+  margin-top: 1.5rem;
+}
+
+.footer {
+  background-color: rgb(152, 147, 216);
+  color: #100f0f;
+  text-align: center;
+  padding: 20px;
+  font-size: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.footer a {
+  color: #100f0f;
+  margin: 0 8px;
+  font-size: 2rem;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  color: red;
+}
+
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    width: 90%;
+    padding: 1rem;
+  }
+
+  nav .image img {
+    margin: 10px 0;
+  }
+
+  .bloc {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  
+}
+
+@media (width: 1440px) {
+    
+}
+
+

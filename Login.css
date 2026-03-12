@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url(https://4kwallpapers.com/images/wallpapers/brown-fox-green-grass-dark-background-canine-wildlife-forest-2560x1440-4533.jpg)
+    no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  
+}
+
+.log {
+  width: 900px;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.5);
+  color: aliceblue;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.log h1 {
+  color: gold;
+  text-align: center;
+  font-size: 100px;
+  margin-bottom: 30px;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.log .contenu {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin: 15px 0;
+  height: 50px;
+  width: 90%;
+}
+
+.contenu input {
+  height: 100%;
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  border: 4px solid gold;
+  border-radius: 60px;
+  font-size: 18px;
+  color: aliceblue;
+  padding: 0 50px 0 20px;
+}
+
+.contenu input::placeholder {
+  color: whitesmoke;
+}
+
+.contenu i {
+  position: absolute;
+  right: 20px;
+  color: gold;
+  font-size: 24px;
+}
+
+.log .souvenir {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  font-size: 17px;
+  margin: 15px 0;
+  color: white;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.souvenir label input {
+  accent-color: white;
+  margin-right: 10px;
+}
+
+.souvenir a {
+  color: white;
+  text-decoration: none;
+}
+
+.souvenir a:hover {
+  text-decoration: underline;
+}
+
+.log .yan {
+  width: 90%;
+  height: 50px;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  font-weight: bold;
+  background-color: #f5f7f9;
+  color: rgb(16, 14, 14);
+  text-decoration: none;
+  font-size: 16px;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.log .yan:hover {
+  background-color: gold;
+  color: black;
+}
+
+
+
+@media (max-width: 768px) {
+  .log {
+    width: 90%;
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  .log h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+
+  .contenu {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .souvenir {
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 15px;
+  }
+
+  .log .yan {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .contenu input {
+    font-size: 16px;
+    padding: 0 45px 0 15px;
+  }
+
+  .contenu i {
+    font-size: 20px;
+    right: 15px;
+  }
+}

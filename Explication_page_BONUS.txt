@@ -1,0 +1,55 @@
+Mes Pages Bonus sont :
+
+- Login.html associé à son CSS donc Login.css.
+Directement inclu dans mon site Web pawsome, il permet de simuler un compte pawsome d'un individu qui se connecte à celui ci avec son mot de passe.
+
+- confidentionalité.html / mention_légales.html associés à leur CSS commun donc légaleXconfidentionalité.css
+Cela permet de donner plus de poid et crédibilité à mon site WEB , ces pages sont placé dans le footer de la page boutique.
+J'ai fait le choix de diversifier mes footer.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Réalisation de Login.html :
+
+Je me suis inspirer forcement des premieres exercice permettant d effectuer un formulaire.
+mais cette fois-ci j ai utilisé seulement la balise input associé au placeholder contrairement à mon utilisation courante de l association label/input.
+j ai donc mis en place une balise mail en indiquant bien le "type =mail"puis"type password" pour mot de passe et enfin j'utilise le label pour faire un checkbox pour le coche "se souvenir de moi".
+
+-j ai utilisé des symbole moderne comme le cadena et l utilisateur sur boxicon que j ai indique dans mon head.
+
+
+Pour le css de Login.css : 
+
+J'ai priorisé la mise en place de mon body bien au milieu de ma page en utilisant Display-flex indispensable pour déplacer mes element sur ma page en étant compatible à la réalisation du reponsive.
+Puis justify-content :  center et align-item: center donc position centrale des element et centralisation du texte.
+Enfin j ai mis en place un fond d ecran sur toute la surface (cover) renard en lien avec mon symbole de site web 
+la class = "contenu"dans mon parent body detient tout mes elements et pout les lié a mon fond d ecran j ai utilise background transparent pour bien l'associer avec mon fond d'écran.
+J’ai utilisé @media (max-width: 768px) pour que ma page s’adapte sur tablette et mobile. 
+J’ai choisi 768px plutôt que 320px car ça couvre plus de tailles d’écrans actuelles, pas seulement les tout petits téléphones.
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Réalisation confidentionalité.html  :
+
+
+Pour cette page, j’ai utilisé le HTML pour organiser le contenu.
+En haut, j’ai mis une barre de navigation avec le titre PAWSOME, un logo et les liens principaux du site.
+Ensuite, j’ai créé un bloc central où j’ai séparé la politique de confidentialité en plusieurs parties (collecte des données, utilisation, durée, droits des utilisateurs).
+ Enfin, j’ai ajouté un footer avec les mentions classiques.
+
+
+Pour le CSS légaleXconfidentionalité.css : 
+
+En CSS, j’ai travaille sur la mise en forme pour que la page soit lisible.
+La barre de navigation est en violet clair avec des boutons dorés qui changent légèrement quand on passe la souris dessus.
+Le contenu principal est placé dans un bloc blanc centré, avec des coins arrondis grace au border-radius et une petite ombre grace au box-shadow pour bien le faire ressortir.
+J’ai aussi stylisé le footer pour qu’il reste cohérent avec le reste de la page.
+
+Pour le responsive, j’ai mis une règle @media (max-width: 600px) : quand l’écran correspond a celui d 'un téléphone, la navigation passe en colonne, le logo et le texte se recentrent, et les marges sont réduites.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Réalisation mention_légales.html avec le meme CSS légaleXconfidentionalité.css :
+
+Pour cette page Mentions legales, j’ai gardé la même structure que la politique de confidentialité : une barre de navigation avec le logo et les liens, un bloc central avec les infos de l’éditeur et la propriété intellectuelle, puis un footer. 
+Le CSS est le même que l’autre page, avec la nav colorée, le bloc blanc centré et un footer cohérent. Grâce au @media (max-width: 600px), la page reste lisible aussi sur téléphone (nav en colonne et marges réduites).

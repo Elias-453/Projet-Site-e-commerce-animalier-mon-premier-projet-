@@ -1,0 +1,341 @@
+nav {
+  width: 100%;
+  height: 12vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 35px;
+  font-style: italic;
+  background-color: rgb(89, 208, 135);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.navigation a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+  background-color: gold;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+.navigation a:hover {
+  background-color: orange;
+}
+
+body::before {
+  content: "";
+  background-image: url("https://4kwallpapers.com/images/walls/thumbs_3t/10269.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  filter: brightness(0.7); 
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px;
+}
+
+.product-item {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 3px solid gold;
+  border-radius: 10px;
+  width: 300px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.product-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid gold;
+  margin-bottom: 10px;
+}
+
+.product-item h3 {
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.achat {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.achat button {
+  padding: 5px 10px;
+  font-size: 1rem;
+}
+
+.achat input {
+  width: 50px;
+  text-align: center;
+  margin: 0 5px;
+  padding: 5px;
+}
+
+.prix {
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.poubelle {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.promotion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ font-weight: 200;
+  margin: 30px auto;
+  max-width: 600px;
+  color: gold;
+}
+
+.promotion input {
+  padding: 8px;
+  flex: 1;
+}
+
+.promotion button {
+  padding: 8px 16px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.calcule_prix {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+}
+
+.calcule_prix p {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.commande {
+  display: flex;
+  justify-content: space-around;
+  margin: 30px auto;
+  max-width: 600px;
+}
+
+.commande button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.achat {
+  background-color: #6c757d;
+  color: white;
+}
+
+.autorisé {
+  background-color: #28a745;
+  color: white;
+}
+
+.footer {
+  background-color: rgb(89, 208, 135);
+  color: #100f0f;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 1024px) {
+  nav {
+    padding: 0 20px;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navigation {
+    width: 100%;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .navigation a {
+    margin: 5px 8px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .product-item {
+    width: 45%; 
+  }
+
+  .promotion,
+  .calcule_prix,
+  .commande {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 15px;
+  }
+
+  nav h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+
+  .navigation {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+    align-items: center;
+  }
+
+  .navigation a {
+    margin: 8px 0;
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    border-radius: 10px;
+  }
+
+  .product-list {
+    padding: 10px;
+  }
+
+  .product-item {
+    width: 100%;
+  }
+
+  .promotion,
+  .calcule_prix,
+  .commande {
+    max-width: 95%;
+  }
+
+  .commande {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .commande button {
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 480px) {
+  nav h1 {
+    font-size: 1.5rem;
+  }
+
+  .navigation a {
+    padding: 10px 15px;
+    font-size: 1rem;
+  }
+
+  .achat button {
+    padding: 5px 8px;
+    font-size: 0.9rem;
+  }
+
+  .achat input {
+    width: 40px;
+  }
+
+  .promotion input {
+    padding: 6px;
+    font-size: 0.9rem;
+  }
+
+  .promotion button {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+
+  .calcule_prix {
+    font-size: 1rem;
+    padding: 15px;
+  }
+
+  .commande button {
+    font-size: 0.95rem;
+    padding: 10px 20px;
+  }
+
+  .footer {
+    font-size: 0.8rem;
+    padding: 15px;
+  }
+}
+
+
+.navigation {
+  display: flex; 
+  gap: 10px;     
+  align-items: center;
+  justify-content: flex-end; 
+  flex-wrap: wrap; 
+}
+
+@media (max-width: 768px) {
+  .navigation {
+    flex-direction: column; 
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .navigation a {
+    margin: 0; 
+    width: 100%; 
+    text-align: center;
+  }
+}

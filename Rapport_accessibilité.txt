@@ -1,0 +1,28 @@
+Rapport d’accessibilité – Site Pawsome
+
+Normes suivies : 
+- WCAG 2.1 (niveau AA)
+- RGAA 4.1
+
+Points mis en oeuvre :
+1. Texte alternatif pour les images
+   - Toutes les balises <img> ont un attribut alt descriptif.
+2. Structure sémantique
+   - Utilisation correcte des balises <header>, <main>, <footer>, <nav>.
+   - Titres hiérarchisés (<h1>, <h2>, etc.).
+3. Navigation claire
+   - Menu présent sur toutes les pages.
+   - Lien de retour sur la page 404.
+4. Formulaire accessible
+   - Chaque champ possède un label associé.
+   - Champs de type approprié (email, tel).
+5. Contrastes et lisibilité
+   - Couleurs contrastées pour le texte et les boutons.
+6. Responsive design
+   - Site lisible sur ordinateur, tablette et mobile.
+7. Liens externes / internes
+   - Aucun lien mort détecté.
+
+Limites connues :
+- Certains contrastes pourraient être améliorés sur certaines images.
+- Les caractéristiques produits pourraient être mieux structurées (liste ou tableau).
